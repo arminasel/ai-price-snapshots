@@ -2,6 +2,12 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-11-29
+
+- opencode/gemini-4-argon: $2 / $10 / $0.1 / — → $4 / $20 / $0.2 / —
+- opencode/gemini-4-carbon: $2 / $10 / $0.1 / — → $4 / $20 / $0.2 / —
+- opencode-go/gemini-4-argon: $2 / $10 / $0.1 / — → $4 / $20 / $0.2 / —
+
 ## 2026-11-26
 
 - openai/gpt-6-astra-healthcare: yeni ($10 / $50 / $1 / —)
