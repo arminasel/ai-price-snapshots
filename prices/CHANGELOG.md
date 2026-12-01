@@ -2,6 +2,23 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-01
+
+- anthropic/claude-sonnet-4-5: listeden çıktı
+- anthropic/claude-sonnet-4-5-20250929: listeden çıktı
+- google/gemini-2.5-pro: $1.25 / $10 / $0.125 / — → $0.75 / $3.75 / $0.075 / —
+- google/gemini-4-argon: $2 / $10 / $0.1 / — → $4 / $20 / $0.2 / —
+- google/gemini-4-carbon: $2 / $10 / $0.1 / — → $4 / $20 / $0.2 / —
+- openai/gpt-5.6: $4 / $20 / $0.4 / $5 → $5 / $30 / $0.5 / $6.25
+- openai/gpt-5.6-sol: $4 / $20 / $0.4 / $5 → $5 / $30 / $0.5 / $6.25
+- openai/gpt-daybreak-blue-latest: $4 / $20 / $0.4 / $5 → $5 / $30 / $0.5 / $6.25
+- opencode/kimi-k2.7-code: listeden çıktı
+- opencode-go/beam-contributor: yeni ($0 / $0 / $0 / —)
+- opencode-go/hy4-flash: yeni ($0.07 / $0.281 / $0.003 / —)
+- opencode-go/step-5: yeni ($1 / $2.7 / $0.1 / —)
+- opencode-go/hy4-flash-free: listeden çıktı
+- opencode-go/kimi-k2.7-code: listeden çıktı
+
 ## 2026-11-29
 
 - opencode/gemini-4-argon: $2 / $10 / $0.1 / — → $4 / $20 / $0.2 / —
