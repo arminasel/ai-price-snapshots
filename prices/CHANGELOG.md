@@ -2,6 +2,11 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-03
+
+- openai/chatgpt-image-latest: listeden çıktı
+- openai/gpt-image-1.5: listeden çıktı
+
 ## 2026-12-01
 
 - anthropic/claude-sonnet-4-5: listeden çıktı

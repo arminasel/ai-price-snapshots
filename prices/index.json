@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-01",
+ "asOf": "2026-12-03",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -21,28 +21,28 @@
     },
     {
      "setting": "Max",
-     "index": 49.3,
+     "index": 49.0,
      "source": "api"
     },
     {
      "setting": "Medium",
-     "index": 43.2,
+     "index": 43.0,
      "source": "api"
     },
     {
      "setting": "Low",
-     "index": 38.7,
+     "index": 39.0,
      "source": "api"
     }
    ]
   },
   "claude-fable-5-2": {
    "name": "Claude Fable 5.2",
-   "index": 56.3,
+   "index": 56.0,
    "variants": [
     {
      "setting": "Medium",
-     "index": 56.3,
+     "index": 56.0,
      "source": "api"
     }
    ]
@@ -91,11 +91,11 @@
   },
   "claude-opus-5-5": {
    "name": "Claude Opus 5.5",
-   "index": 59.1,
+   "index": 59.0,
    "variants": [
     {
      "setting": "Max",
-     "index": 59.1,
+     "index": 59.0,
      "source": "api"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
      "setting": "High",
-     "index": 41.5,
+     "index": 41.0,
      "source": "api"
     },
     {
@@ -146,7 +146,7 @@
     },
     {
      "setting": "Medium",
-     "index": 30.9,
+     "index": 31.0,
      "source": "api"
     }
    ]
@@ -164,11 +164,11 @@
   },
   "gemini-3.5-flash-lite": {
    "name": "Gemini 3.5 Flash-Lite",
-   "index": 11.7,
+   "index": 12.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 11.7,
+     "index": 12.0,
      "source": "api"
     }
    ]
@@ -186,27 +186,27 @@
   },
   "gemini-4-carbon": {
    "name": "Gemini 4 Carbon",
-   "index": 58.4,
+   "index": 58.0,
    "variants": [
     {
      "setting": "Medium",
-     "index": 58.4,
+     "index": 58.0,
      "source": "api"
     }
    ]
   },
   "gemini-4-neon": {
    "name": "Gemini 4 Neon",
-   "index": 54.9,
+   "index": 55.0,
    "variants": [
     {
      "setting": "Medium",
-     "index": 54.9,
+     "index": 55.0,
      "source": "api"
     },
     {
      "setting": "Low",
-     "index": 44.1,
+     "index": 44.0,
      "source": "api"
     }
    ]
@@ -233,18 +233,18 @@
     },
     {
      "setting": "Max",
-     "index": 27.7,
+     "index": 28.0,
      "source": "api"
     }
    ]
   },
   "glm-5.3-flash-free": {
    "name": "GLM-5.3-Flash",
-   "index": 27.7,
+   "index": 28.0,
    "variants": [
     {
      "setting": "Max",
-     "index": 27.7,
+     "index": 28.0,
      "source": "api"
     }
    ]
@@ -282,16 +282,16 @@
   },
   "gpt-6-astra": {
    "name": "GPT-6 Astra",
-   "index": 56.9,
+   "index": 57.0,
    "variants": [
     {
      "setting": "Max",
-     "index": 56.9,
+     "index": 57.0,
      "source": "api"
     },
     {
      "setting": "Xhigh",
-     "index": 55.4,
+     "index": 55.0,
      "source": "api"
     },
     {
@@ -327,7 +327,7 @@
     },
     {
      "setting": "Xhigh",
-     "index": 23.5,
+     "index": 23.0,
      "source": "api"
     },
     {
@@ -337,18 +337,18 @@
     },
     {
      "setting": "Medium",
-     "index": 18.5,
+     "index": 18.0,
      "source": "api"
     }
    ]
   },
   "gpt-6.1-sol": {
    "name": "GPT-6.1 Sol",
-   "index": 52.4,
+   "index": 52.0,
    "variants": [
     {
      "setting": "Xhigh",
-     "index": 52.4,
+     "index": 52.0,
      "source": "api"
     },
     {
@@ -358,7 +358,7 @@
     },
     {
      "setting": "High",
-     "index": 50.3,
+     "index": 50.0,
      "source": "api"
     },
     {
@@ -375,22 +375,22 @@
   },
   "gpt-6.1-terra": {
    "name": "GPT-6.1 Terra",
-   "index": 30.5,
+   "index": 30.0,
    "variants": [
     {
      "setting": "Non-reasoning",
-     "index": 30.5,
+     "index": 30.0,
      "source": "api"
     }
    ]
   },
   "gpt-6.2-sol": {
    "name": "GPT-6.2 Sol",
-   "index": 55.6,
+   "index": 56.0,
    "variants": [
     {
      "setting": "Xhigh",
-     "index": 55.6,
+     "index": 56.0,
      "source": "api"
     }
    ]
@@ -406,12 +406,12 @@
     },
     {
      "setting": "High",
-     "index": 35.2,
+     "index": 35.0,
      "source": "api"
     },
     {
      "setting": "Low",
-     "index": 31.1,
+     "index": 31.0,
      "source": "api"
     }
    ]
@@ -440,33 +440,33 @@
   },
   "mimo-v2.6-flash": {
    "name": "MiMo-V2.6-Flash",
-   "index": 26.8,
+   "index": 27.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 26.8,
+     "index": 27.0,
      "source": "api"
     }
    ]
   },
   "mimo-v2.6-flash-free": {
    "name": "MiMo-V2.6-Flash",
-   "index": 26.8,
+   "index": 27.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 26.8,
+     "index": 27.0,
      "source": "api"
     }
    ]
   },
   "mimo-v2.6-pro": {
    "name": "MiMo-V2.6-Pro",
-   "index": 29.9,
+   "index": 30.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 29.9,
+     "index": 30.0,
      "source": "api"
     }
    ]
@@ -495,38 +495,38 @@
   },
   "mistral-large-4": {
    "name": "Mistral Large 4",
-   "index": 25.2,
+   "index": 25.0,
    "variants": [
     {
      "setting": "Preview",
-     "index": 25.2,
+     "index": 25.0,
      "source": "api"
     },
     {
      "setting": "Medium",
-     "index": 23.1,
+     "index": 23.0,
      "source": "api"
     }
    ]
   },
   "nemotron-3.5-lightning-free": {
    "name": "Nemotron 3.5 Lightning",
-   "index": 5.5,
+   "index": 6.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 5.5,
+     "index": 6.0,
      "source": "api"
     }
    ]
   },
   "north-mini-code-free": {
    "name": "North Mini Code",
-   "index": 3.4,
+   "index": 3.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 3.4,
+     "index": 3.0,
      "source": "api"
     }
    ]
@@ -544,48 +544,48 @@
   },
   "step-5": {
    "name": "Step 5 Preview",
-   "index": 40.4,
+   "index": 40.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 40.4,
+     "index": 40.0,
      "source": "api"
     },
     {
      "setting": "Preview",
-     "index": 28.5,
+     "index": 29.0,
      "source": "api"
     }
    ]
   },
   "step-5-preview": {
    "name": "Step 5 Preview",
-   "index": 40.4,
+   "index": 40.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 40.4,
+     "index": 40.0,
      "source": "api"
     },
     {
      "setting": "Preview",
-     "index": 28.5,
+     "index": 29.0,
      "source": "api"
     }
    ]
   },
   "step-5-preview-free": {
    "name": "Step 5 Preview",
-   "index": 40.4,
+   "index": 40.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 40.4,
+     "index": 40.0,
      "source": "api"
     },
     {
      "setting": "Preview",
-     "index": 28.5,
+     "index": 29.0,
      "source": "api"
     }
    ]
