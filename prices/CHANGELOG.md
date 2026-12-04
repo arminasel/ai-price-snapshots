@@ -2,6 +2,11 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-04
+
+- opencode-go/glm-5.4: yeni ($1.4 / $4.4 / $0.26 / —)
+- opencode-go/minimax-m4: yeni ($0.8 / $3.1 / $0.05 / —)
+
 ## 2026-12-03
 
 - openai/chatgpt-image-latest: listeden çıktı
