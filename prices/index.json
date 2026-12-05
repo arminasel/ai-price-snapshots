@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-03",
+ "asOf": "2026-12-05",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -489,6 +489,17 @@
     {
      "setting": "Varsayılan",
      "index": 19.0,
+     "source": "api"
+    }
+   ]
+  },
+  "minimax-m4": {
+   "name": "MiniMax-M4",
+   "index": 47.0,
+   "variants": [
+    {
+     "setting": "Varsayılan",
+     "index": 47.0,
      "source": "api"
     }
    ]

@@ -2,6 +2,11 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-05
+
+- opencode/subq-savant-1.4-free: yeni ($0 / $0 / $0 / —)
+- opencode/tinsel-alpha-free: yeni ($0 / $0 / $0 / —)
+
 ## 2026-12-04
 
 - opencode-go/glm-5.4: yeni ($1.4 / $4.4 / $0.26 / —)
