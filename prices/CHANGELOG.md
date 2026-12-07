@@ -2,6 +2,10 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-07
+
+- opencode/deepseek-v4.1-flash-ultra-fast: yeni ($1.2 / $4.8 / $0.024 / —)
+
 ## 2026-12-06
 
 - opencode-go/subq-savant-1.4-free: yeni ($0 / $0 / $0 / —)
