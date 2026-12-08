@@ -2,6 +2,10 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-08
+
+- opencode/amazon-ergo-1.0: yeni ($1.1 / $3.3 / $0.033 / $1.375)
+
 ## 2026-12-07
 
 - opencode/deepseek-v4.1-flash-ultra-fast: yeni ($1.2 / $4.8 / $0.024 / —)

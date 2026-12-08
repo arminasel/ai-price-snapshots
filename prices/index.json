@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-05",
+ "asOf": "2026-12-08",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -245,6 +245,17 @@
     {
      "setting": "Max",
      "index": 28.0,
+     "source": "api"
+    }
+   ]
+  },
+  "glm-5.4": {
+   "name": "GLM-5.4",
+   "index": 31.0,
+   "variants": [
+    {
+     "setting": "Low",
+     "index": 31.0,
      "source": "api"
     }
    ]
@@ -498,7 +509,7 @@
    "index": 47.0,
    "variants": [
     {
-     "setting": "Varsayılan",
+     "setting": "Max",
      "index": 47.0,
      "source": "api"
     }
