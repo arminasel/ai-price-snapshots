@@ -2,6 +2,12 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-09
+
+- opencode/muse-ember-1.1-free: yeni ($0 / $0 / $0 / —)
+- opencode/qwen3.8-omni-flash: yeni ($0.113 / $0.382 / $0.014 / $0.113)
+- opencode-go/muse-ember-1.1-free: yeni ($0 / $0 / $0 / —)
+
 ## 2026-12-08
 
 - opencode/amazon-ergo-1.0: yeni ($1.1 / $3.3 / $0.033 / $1.375)
