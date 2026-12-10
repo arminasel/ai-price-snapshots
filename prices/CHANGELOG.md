@@ -2,6 +2,10 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-10
+
+- opencode/flint-v1.1-free: yeni ($0 / $0 / $0 / —)
+
 ## 2026-12-09
 
 - opencode/muse-ember-1.1-free: yeni ($0 / $0 / $0 / —)

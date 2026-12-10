@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-10",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -511,6 +511,11 @@
     {
      "setting": "Max",
      "index": 47.0,
+     "source": "api"
+    },
+    {
+     "setting": "Medium",
+     "index": 41.0,
      "source": "api"
     }
    ]
