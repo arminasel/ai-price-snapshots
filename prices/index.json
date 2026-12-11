@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -15,14 +15,14 @@
      "source": "manual"
     },
     {
-     "setting": "High",
-     "index": 51.0,
+     "setting": "Max",
+     "index": 53.0,
      "source": "manual"
     },
     {
-     "setting": "Max",
-     "index": 49.0,
-     "source": "api"
+     "setting": "High",
+     "index": 51.0,
+     "source": "manual"
     },
     {
      "setting": "Medium",
@@ -406,6 +406,27 @@
     }
    ]
   },
+  "gpt-6.3-astra": {
+   "name": "GPT-6.3 Astra",
+   "index": 64.0,
+   "variants": [
+    {
+     "setting": "Max",
+     "index": 64.0,
+     "source": "api"
+    },
+    {
+     "setting": "Xhigh",
+     "index": 62.0,
+     "source": "api"
+    },
+    {
+     "setting": "Low",
+     "index": 43.0,
+     "source": "api"
+    }
+   ]
+  },
   "grok-4.7": {
    "name": "Grok 4.7",
    "index": 46.0,
@@ -511,11 +532,6 @@
     {
      "setting": "Max",
      "index": 47.0,
-     "source": "api"
-    },
-    {
-     "setting": "Medium",
-     "index": 41.0,
      "source": "api"
     }
    ]

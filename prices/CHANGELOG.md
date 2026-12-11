@@ -2,6 +2,11 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-11
+
+- openai/gpt-6.3-astra: yeni ($8 / $40 / $0.4 / $10)
+- opencode/gpt-6.3-astra: yeni ($8 / $40 / $0.4 / $10)
+
 ## 2026-12-10
 
 - opencode/flint-v1.1-free: yeni ($0 / $0 / $0 / —)
