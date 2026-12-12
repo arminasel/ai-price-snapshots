@@ -2,6 +2,18 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-12
+
+- openai/gpt-6-luna-healthcare: yeni ($0.1 / $0.5 / $0.01 / $0.125)
+- openai/gpt-6.1-terra-healthcare: yeni ($1 / $5 / $0.05 / $1.25)
+- openai/gpt-6.3-astra-healthcare: yeni ($8 / $40 / $0.4 / $10)
+- openai/gpt-5: listeden çıktı
+- openai/gpt-5-mini: listeden çıktı
+- openai/gpt-5-nano: listeden çıktı
+- openai/gpt-5-pro: listeden çıktı
+- openai/o3: listeden çıktı
+- openai/o3-pro: listeden çıktı
+
 ## 2026-12-11
 
 - openai/gpt-6.3-astra: yeni ($8 / $40 / $0.4 / $10)
