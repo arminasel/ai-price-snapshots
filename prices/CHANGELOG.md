@@ -2,6 +2,11 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-16
+
+- opencode/deepseek-v4.1-flash-fast: yeni ($0.6 / $2.4 / $0.012 / —)
+- opencode-go/deepseek-v4.1-flash-fast: yeni ($0.3 / $1.2 / $0.006 / —)
+
 ## 2026-12-12
 
 - openai/gpt-6-luna-healthcare: yeni ($0.1 / $0.5 / $0.01 / $0.125)
