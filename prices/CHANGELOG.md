@@ -4,6 +4,10 @@ Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbelle
 
 ## 2026-12-16
 
+- opencode-go/muse-ember-1.1: yeni ($0.07 / $0.35 / $0.002 / —)
+
+## 2026-12-16
+
 - opencode/deepseek-v4.1-flash-fast: yeni ($0.6 / $2.4 / $0.012 / —)
 - opencode-go/deepseek-v4.1-flash-fast: yeni ($0.3 / $1.2 / $0.006 / —)
 
