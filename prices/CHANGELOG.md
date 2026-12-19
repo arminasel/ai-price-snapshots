@@ -2,6 +2,14 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-19
+
+- google/gemini-helium: yeni ($1.5 / $7.5 / $0.075 / —)
+- opencode/gemini-helium: yeni ($1.5 / $7.5 / $0.075 / —)
+- opencode/glm-5.3-fast: yeni ($2.8 / $8.8 / $0.52 / —)
+- opencode/kimi-k3.1-pro-fast: yeni ($4 / $20 / $0.4 / $4)
+- opencode/muse-ember-1.1: yeni ($0.07 / $0.35 / $0.002 / —)
+
 ## 2026-12-16
 
 - opencode-go/muse-ember-1.1: yeni ($0.07 / $0.35 / $0.002 / —)
