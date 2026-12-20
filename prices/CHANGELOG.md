@@ -2,6 +2,19 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-20
+
+- google/gemini-2.5-pro: $0.75 / $3.75 / $0.075 / — → $1.5 / $7.5 / $0.15 / —
+- google/gemini-3.6-flash: $0.75 / $3.75 / $0.075 / — → $1.5 / $7.5 / $0.15 / —
+- google/gemini-3.7-flash: $0.75 / $3.75 / $0.075 / — → $1.5 / $7.5 / $0.15 / —
+- google/gemini-3.8-flash: $0.75 / $3.75 / $0.075 / — → $1.5 / $7.5 / $0.15 / —
+- google/gemini-flash-latest: $0.75 / $3.75 / $0.075 / — → $1.5 / $7.5 / $0.15 / —
+- opencode/hy4: yeni ($0.834 / $2.501 / $0.042 / —)
+- opencode/minimax-m3.1-flash: yeni ($0.15 / $0.6 / $0.015 / $0.15)
+- opencode/nemotron-3.5-super-vl: yeni ($0.15 / $0.5 / $0.02 / —)
+- opencode-go/glm-5.3-fast: yeni ($2.8 / $8.8 / $0.52 / —)
+- opencode-go/kimi-k3.1-pro-fast: yeni ($4 / $20 / $0.4 / $4)
+
 ## 2026-12-19
 
 - google/gemini-helium: yeni ($1.5 / $7.5 / $0.075 / —)
