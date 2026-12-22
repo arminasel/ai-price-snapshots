@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-19",
+ "asOf": "2026-12-22",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -120,6 +120,17 @@
     }
    ]
   },
+  "claude-opus-5-6": {
+   "name": "Claude Opus 5.6",
+   "index": 59.0,
+   "variants": [
+    {
+     "setting": "Medium",
+     "index": 59.0,
+     "source": "api"
+    }
+   ]
+  },
   "claude-sonnet-5-5": {
    "name": "Claude Sonnet 5.5",
    "index": 56.0,
@@ -147,6 +158,22 @@
     {
      "setting": "Medium",
      "index": 28.0,
+     "source": "api"
+    }
+   ]
+  },
+  "claude-sonnet-5-6": {
+   "name": "Claude Sonnet 5.6",
+   "index": 59.0,
+   "variants": [
+    {
+     "setting": "Max",
+     "index": 59.0,
+     "source": "api"
+    },
+    {
+     "setting": "Low",
+     "index": 46.0,
      "source": "api"
     }
    ]
@@ -510,6 +537,28 @@
     {
      "setting": "Max",
      "index": 43.0,
+     "source": "api"
+    }
+   ]
+  },
+  "muse-ember-1.1": {
+   "name": "Muse Ember 1.1",
+   "index": 34.0,
+   "variants": [
+    {
+     "setting": "High",
+     "index": 34.0,
+     "source": "api"
+    }
+   ]
+  },
+  "muse-ember-1.1-free": {
+   "name": "Muse Ember 1.1",
+   "index": 34.0,
+   "variants": [
+    {
+     "setting": "High",
+     "index": 34.0,
      "source": "api"
     }
    ]

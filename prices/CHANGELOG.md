@@ -2,6 +2,13 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-22
+
+- anthropic/claude-opus-5-6: yeni ($4 / $20 / $0.2 / $5)
+- anthropic/claude-sonnet-5-6: yeni ($2 / $10 / $0.1 / $2.5)
+- opencode/claude-opus-5-6: yeni ($4 / $20 / $0.2 / $5)
+- opencode/claude-sonnet-5-6: yeni ($2 / $10 / $0.1 / $2.5)
+
 ## 2026-12-20
 
 - google/gemini-2.5-pro: $0.75 / $3.75 / $0.075 / — → $1.5 / $7.5 / $0.15 / —
