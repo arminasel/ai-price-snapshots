@@ -2,6 +2,11 @@
 
 Kaynak: https://models.dev/api.json (USD / 1M token: girdi / çıktı / önbellek okuma / önbellek yazma).
 
+## 2026-12-24
+
+- opencode-go/subq-savant-1.4: yeni ($0.1 / $0.5 / $0.01 / —)
+- opencode-go/subq-savant-1.5: yeni ($0.1 / $0.5 / $0.01 / —)
+
 ## 2026-12-23
 
 - google/gemini-3.5-flash: $1.5 / $9 / $0.15 / — → $1.5 / $7.5 / $0.15 / —

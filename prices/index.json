@@ -1,7 +1,7 @@
 {
  "source": "https://artificialanalysis.ai",
  "attribution": "Artificial Analysis Intelligence Index",
- "asOf": "2026-12-22",
+ "asOf": "2026-12-24",
  "manualAsOf": "2026-10-10",
  "rule": "every listed setting kept; index = best setting",
  "models": {
@@ -465,7 +465,7 @@
     },
     {
      "setting": "High",
-     "index": 33.0,
+     "index": 34.0,
      "source": "api"
     },
     {
@@ -587,33 +587,33 @@
   },
   "step-5": {
    "name": "Step 5",
-   "index": 36.0,
+   "index": 37.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 36.0,
+     "index": 37.0,
      "source": "api"
     }
    ]
   },
   "step-5-preview": {
    "name": "Step 5",
-   "index": 36.0,
+   "index": 37.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 36.0,
+     "index": 37.0,
      "source": "api"
     }
    ]
   },
   "step-5-preview-free": {
    "name": "Step 5",
-   "index": 36.0,
+   "index": 37.0,
    "variants": [
     {
      "setting": "Varsayılan",
-     "index": 36.0,
+     "index": 37.0,
      "source": "api"
     }
    ]
